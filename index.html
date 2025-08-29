@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>🎉 Bugünün Günlüğü</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1 class="title">📘 Bugünün Günlüğü</h1>
+    <form id="diaryForm">
+      <input type="date" id="date" required />
+      <textarea id="summary" placeholder="Bugünün özeti..." required></textarea>
+
+      <div class="emoji-picker">
+        <label><input type="radio" name="emoji" value="😀" required><span>😀</span></label>
+        <label><input type="radio" name="emoji" value="😴"><span>😴</span></label>
+        <label><input type="radio" name="emoji" value="😡"><span>😡</span></label>
+        <label><input type="radio" name="emoji" value="😍"><span>😍</span></label>
+      </div>
+
+      <button type="submit">💾 Kaydet</button>
+    </form>
+
+    <ul id="diaryList"></ul>
+  </div>
+
+  <img src="kanarya.jpg" id="kanarya" alt="Kanarya" />
+
+  <script src="script.js"></script>
+</body>
+</html>
